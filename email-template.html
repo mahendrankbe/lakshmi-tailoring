@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Tailoring Inquiry</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f4f6f9; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased;">
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f4f6f9; padding: 25px 10px;">
+        <tr>
+            <td align="center">
+                <!-- Main Email Card Container (Max Width: 560px for perfect mobile display) -->
+                <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 560px; background-color: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 30px rgba(0,0,0,0.08); border: 1px solid #e5e9f0;">
+                    
+                    <!-- Header Section with Luxury Brand Accent -->
+                    <tr>
+                        <td style="background: linear-gradient(135deg, #0e1118 0%, #1a1f2c 100%); padding: 32px 25px; text-align: center; border-bottom: 3px solid #d4af37;">
+                            <div style="font-size: 13px; font-weight: 700; color: #d4af37; letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 6px;">
+                                ✦ LAKSHMI'S TAILORING & BOUTIQUE ✦
+                            </div>
+                            <h1 style="margin: 0; color: #ffffff; font-size: 24px; font-weight: 700; line-height: 1.3;">
+                                New Client Inquiry Received!
+                            </h1>
+                            <p style="margin: 8px 0 0; color: #a4b1cd; font-size: 13px;">
+                                An appointment request has arrived from your website.
+                            </p>
+                        </td>
+                    </tr>
+
+                    <!-- Customer Profile Card -->
+                    <tr>
+                        <td style="padding: 28px 24px 16px;">
+                            <div style="background-color: #fbf9f5; border: 1.5px solid #ebd9a2; border-radius: 12px; padding: 20px; margin-bottom: 22px;">
+                                <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tr>
+                                        <td style="padding-bottom: 12px; border-bottom: 1px solid #ebd9a2;">
+                                            <span style="font-size: 12px; font-weight: 600; text-transform: uppercase; color: #8c6d1f; letter-spacing: 0.5px;">Customer Name</span>
+                                            <div style="font-size: 19px; font-weight: 700; color: #12151c; margin-top: 3px;">
+                                                👤 {{name}}
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 14px 0 12px; border-bottom: 1px solid #ebd9a2;">
+                                            <span style="font-size: 12px; font-weight: 600; text-transform: uppercase; color: #8c6d1f; letter-spacing: 0.5px;">Mobile Number</span>
+                                            <div style="font-size: 20px; font-weight: 800; color: #0e8345; margin-top: 3px; letter-spacing: 0.5px;">
+                                                📱 {{mobile}}
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 14px 0 12px; border-bottom: 1px solid #ebd9a2;">
+                                            <span style="font-size: 12px; font-weight: 600; text-transform: uppercase; color: #8c6d1f; letter-spacing: 0.5px;">Service Requested</span>
+                                            <div style="font-size: 16px; font-weight: 600; color: #1f2430; margin-top: 3px;">
+                                                👗 {{service}}
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding-top: 12px;">
+                                            <span style="font-size: 12px; font-weight: 600; text-transform: uppercase; color: #8c6d1f; letter-spacing: 0.5px;">Received Date & Time</span>
+                                            <div style="font-size: 14px; font-weight: 500; color: #555e70; margin-top: 3px;">
+                                                🕒 {{time}}
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+
+                            <!-- Customer Notes / Requirements Box -->
+                            <div style="background-color: #f7f9fc; border: 1px solid #e1e7f0; border-radius: 12px; padding: 18px 20px; margin-bottom: 25px;">
+                                <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; color: #49556d; letter-spacing: 0.5px; margin-bottom: 8px;">
+                                    📝 Customer Requirements / Notes:
+                                </div>
+                                <div style="font-size: 15px; color: #1c2230; line-height: 1.6; white-space: pre-wrap; word-break: break-word;">
+{{notes}}
+                                </div>
+                            </div>
+
+                            <!-- One-Tap Quick Action Buttons (Optimized for Mobile Phones) -->
+                            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 15px;">
+                                <tr>
+                                    <td align="center" style="padding-bottom: 12px;">
+                                        <!-- WhatsApp Quick Chat Button -->
+                                        <a href="{{whatsapp_link}}" target="_blank" style="display: block; width: 100%; box-sizing: border-box; background-color: #25D366; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 700; padding: 16px 20px; border-radius: 12px; text-align: center; box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);">
+                                            💬 Chat on WhatsApp with {{name}}
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td align="center">
+                                        <!-- Direct Call Button -->
+                                        <a href="{{call_link}}" style="display: block; width: 100%; box-sizing: border-box; background: linear-gradient(135deg, #181d29 0%, #0e1118 100%); color: #d4af37; border: 1.5px solid #d4af37; text-decoration: none; font-size: 16px; font-weight: 700; padding: 15px 20px; border-radius: 12px; text-align: center; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);">
+                                            📞 Call {{name}} Directly
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <p style="font-size: 12px; color: #737e93; text-align: center; margin: 16px 0 6px;">
+                                💡 Tip: Tap either button above on your mobile phone to respond to the customer immediately.
+                            </p>
+                        </td>
+                    </tr>
+
+                    <!-- Footer Section -->
+                    <tr>
+                        <td style="background-color: #f7f9fc; border-top: 1px solid #edf0f5; padding: 22px; text-align: center;">
+                            <div style="font-size: 13px; font-weight: 700; color: #1c2230;">
+                                LAKSHMI'S TAILORING & BOUTIQUE
+                            </div>
+                            <div style="font-size: 12px; color: #6b778d; margin-top: 4px;">
+                                Dindigul, Tamil Nadu • Contact: +91 8667441462
+                            </div>
+                            <div style="font-size: 11px; color: #9da8be; margin-top: 10px;">
+                                This message was automatically generated from your website appointment form.
+                            </div>
+                        </td>
+                    </tr>
+
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+

@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAKSHMI'S TAILORING | Bespoke Ladies Boutique & Bridal Studio Dindigul</title>
+    <meta name="description" content="Dindigul's premier ladies tailoring studio specializing in designer bridal blouses, intricate Aari embroidery, custom salwar suits, lehengas, and certified tailoring masterclasses.">
+    <meta name="keywords" content="ladies tailoring Dindigul, bridal blouse stitching, Aari work blouse, custom salwar suit, tailoring classes Dindigul, Lakshmi tailoring">
+    <meta name="theme-color" content="#12151c">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Early Theme Initializer (prevents theme flicker) -->
+    <script>
+        (function() {
+            try {
+                var savedTheme = localStorage.getItem('lakshmi_theme');
+                if (savedTheme === 'dark' || savedTheme === 'light') {
+                    document.documentElement.setAttribute('data-theme', savedTheme);
+                } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                } else {
+                    document.documentElement.setAttribute('data-theme', 'light');
+                }
+            } catch(e) {}
+        })();
+    </script>
+</head>
+
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scrollProgress" class="scroll-progress-bar"></div>
+
+    <!-- Announcement Bar -->
+    <div class="top-announcement-bar">
+        <div class="container announcement-content">
+            <span class="announcement-badge">Special Offer</span>
+            <p>✨ Free Trial & Custom Fitting Adjustment on All Bridal Orders | <a href="#contact">Book Your Slot</a></p>
+            <div class="announcement-contact">
+                <a href="tel:+918667441462" class="phone-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    +91 8667441462
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header id="mainHeader">
+        <nav class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-mark">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="6" cy="6" r="3"></circle>
+                        <circle cx="6" cy="18" r="3"></circle>
+                        <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+                        <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+                        <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+                    </svg>
+                </span>
+                <div class="logo-text">
+                    <span class="brand-title">LAKSHMI'S</span>
+                    <span class="brand-subtitle">TAILORING & BOUTIQUE</span>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#process" class="nav-link">How It Works</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button (Top Corner) -->
+                <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Dark / Light Theme" title="Switch Theme">
+                    <span class="theme-icon-sun" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                    </span>
+                    <span class="theme-icon-moon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </span>
+                </button>
+
+                <a href="#contact" class="primary-btn nav-cta-btn">
+                    <span>Book Fitting</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer-overlay" id="drawerOverlay"></div>
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="mobile-drawer-header">
+            <div class="logo-text">
+                <span class="brand-title">LAKSHMI'S</span>
+                <span class="brand-subtitle">TAILORING & BOUTIQUE</span>
+            </div>
+            <div class="drawer-header-actions">
+                <button class="theme-toggle-btn drawer-theme-toggle" id="drawerThemeToggleBtn" aria-label="Toggle Dark / Light Theme" title="Switch Theme">
+                    <span class="theme-icon-sun" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                    </span>
+                    <span class="theme-icon-moon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </span>
+                </button>
+                <button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close Navigation Menu">&times;</button>
+            </div>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#about" class="mobile-link">About Us</a></li>
+            <li><a href="#services" class="mobile-link">Services</a></li>
+            <li><a href="#process" class="mobile-link">How It Works</a></li>
+            <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+            <li><a href="#reviews" class="mobile-link">Reviews</a></li>
+            <li><a href="#faq" class="mobile-link">FAQ</a></li>
+            <li><a href="#contact" class="mobile-link">Contact Us</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+            <a href="https://wa.me/918667441462?text=Hello%20Lakshmi's%20Tailoring,%20I%20would%20like%20to%20inquire%20about%20stitching%20services." target="_blank" class="whatsapp-btn-full">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                Chat on WhatsApp
+            </a>
+            <p class="drawer-contact-note">Dindigul, Tamil Nadu • Mon - Sat: 9:30 AM - 8:30 PM</p>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" aria-hidden="true">
+            <span class="particle p1"></span>
+            <span class="particle p2"></span>
+            <span class="particle p3"></span>
+            <span class="particle p4"></span>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-in">
+                <span class="sparkle">✦</span>
+                Dindigul's Premier Ladies Tailoring & Bridal Studio
+                <span class="sparkle">✦</span>
+            </div>
+
+            <h1 class="hero-title animate-fade-in-up">
+                Crafting Elegance, <br>
+                <span class="gradient-text">Stitch by Stitch</span>
+            </h1>
+
+            <p class="hero-subtitle animate-fade-in-up delay-1">
+                Experience bespoke ladies tailoring, breathtaking bridal blouses with handcrafted Aari work, designer salwar suits, and certified tailoring masterclasses.
+            </p>
+
+            <div class="hero-btn-group animate-fade-in-up delay-2">
+                <a href="#contact" class="primary-btn hero-btn glow-effect">
+                    <span>Book Appointment</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                
+                <a href="https://wa.me/918667441462?text=Hello%20Lakshmi's%20Tailoring,%20I%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank" class="secondary-btn hero-whatsapp-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    <span>WhatsApp Inquiry</span>
+                </a>
+            </div>
+
+            <!-- Trust Stats Counter Strip -->
+            <div class="hero-stats-grid animate-fade-in-up delay-3">
+                <div class="stat-card">
+                    <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Years of Mastery</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="5000">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span>
+                    <span class="stat-label">Custom Fit Guarantee</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-rating">4.9 ★</span>
+                    <span class="stat-label">Client Love Rating</span>
+                </div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About Section">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section reveal">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal-left">
+                    <div class="about-image-frame">
+                        <img src="Image.png" alt="Lakshmi's Tailoring Studio Craftsmanship" class="main-about-img">
+                        <div class="experience-badge">
+                            <span class="exp-num">15+</span>
+                            <span class="exp-text">Years of Fashion Heritage</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text-content reveal-right">
+                    <div class="section-tag">About Our Studio</div>
+                    <h2 class="section-title">Where Traditional Artistry Meets Modern Fashion</h2>
+                    <div class="divider-left"></div>
+                    <p class="about-lead">
+                        Rooted in the cultural heart of <strong>Dindigul, Tamil Nadu</strong>, Lakshmi's Tailoring has been a cherished sanctuary for ladies who appreciate flawless couture, impeccable drape, and exquisite hand detailing.
+                    </p>
+                    <p class="about-desc">
+                        Whether it is a sacred muhurtham bridal blouse woven with zardozi threadwork, an everyday lightweight salwar suit, or empowering aspiring tailors through hands-on masterclasses — we pour passion, precision, and perfection into every cut.
+                    </p>
+
+                    <div class="pillars-grid">
+                        <div class="pillar-item">
+                            <div class="pillar-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            </div>
+                            <div class="pillar-info">
+                                <h4>Bespoke Contoured Fit</h4>
+                                <p>Custom measurements tailored to your natural body shape for 100% comfort.</p>
+                            </div>
+                        </div>
+
+                        <div class="pillar-item">
+                            <div class="pillar-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                            </div>
+                            <div class="pillar-info">
+                                <h4>Handcrafted Aari & Maggam</h4>
+                                <p>Intricate zardozi, stones, beads, and cutwork by seasoned artisan masters.</p>
+                            </div>
+                        </div>
+
+                        <div class="pillar-item">
+                            <div class="pillar-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            </div>
+                            <div class="pillar-info">
+                                <h4>Punctual & Express Delivery</h4>
+                                <p>Guaranteed on-schedule delivery, with 24-48 hour rush orders available.</p>
+                            </div>
+                        </div>
+
+                        <div class="pillar-item">
+                            <div class="pillar-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                            </div>
+                            <div class="pillar-info">
+                                <h4>Tailoring Academy</h4>
+                                <p>Practical pattern-making and stitching masterclasses with personal mentoring.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-action">
+                        <a href="#services" class="primary-btn">Explore Our Services</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Bespoke Offerings</span>
+                <h2>Our Tailoring Services</h2>
+                <div class="divider"></div>
+                <p class="section-intro">From daily elegance to grand bridal attire, we bring your fashion aspirations to life with unmatched finesse.</p>
+            </div>
+
+            <div class="service-container">
+                <!-- Service 1: Blouse Stitching -->
+                <div class="card service-card">
+                    <div class="card-img-wrapper">
+                        <img src="Blouse.png" alt="Designer Blouse Stitching">
+                        <span class="service-badge">Bestseller</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Designer Blouse Stitching</h3>
+                        <p>Princess cut, boat neck, backless, potli buttons, and high neck blouses crafted to fit you like a second skin.</p>
+                        <ul class="service-tags">
+                            <li><span>✦ Perfect Bust Contour</span></li>
+                            <li><span>✦ Padded & Non-Padded</span></li>
+                            <li><span>✦ Designer Necklines</span></li>
+                        </ul>
+                        <div class="card-footer">
+                            <a href="#contact" class="service-inquire-btn" data-service="Designer Blouse Stitching">Book Stitching →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2: Bridal Collection -->
+                <div class="card service-card featured-service">
+                    <div class="card-img-wrapper">
+                        <img src="Bridal Collection.png" alt="Bridal Collection & Aari Work">
+                        <span class="service-badge luxury-badge">Signature Bridal</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Bridal Collection & Aari Work</h3>
+                        <p>Exclusive bridal couture featuring rich Aari embroidery, zardozi, kundan stones, beadwork, and intricate bridal motifs.</p>
+                        <ul class="service-tags">
+                            <li><span>✦ Handcrafted Aari Art</span></li>
+                            <li><span>✦ Muhurtham Couture</span></li>
+                            <li><span>✦ Cutwork & Velvet Piping</span></li>
+                        </ul>
+                        <div class="card-footer">
+                            <a href="#contact" class="service-inquire-btn" data-service="Bridal Collection & Aari Work">Book Bridal Consultation →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3: Salwar Suits -->
+                <div class="card service-card">
+                    <div class="card-img-wrapper">
+                        <img src="Salwar Suits.png" alt="Custom Salwar Suits">
+                        <span class="service-badge">Daily & Festive</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Salwar Suits & Chudidhars</h3>
+                        <p>Tailor-made Punjabi patiala, straight-cut suits, floor-length Anarkalis, and trendy palazzo sets with premium finishing.</p>
+                        <ul class="service-tags">
+                            <li><span>✦ Anarkali & Straight Cut</span></li>
+                            <li><span>✦ Soft Lining & Piping</span></li>
+                            <li><span>✦ Flawless Comfortable Fit</span></li>
+                        </ul>
+                        <div class="card-footer">
+                            <a href="#contact" class="service-inquire-btn" data-service="Salwar Suits & Chudidhars">Inquire Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4: Lehengas & Ethnic Gowns -->
+                <div class="card service-card">
+                    <div class="card-img-wrapper">
+                        <img src="Layes.png" alt="Lehengas & Gowns">
+                        <span class="service-badge">Celebration Wear</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Lehengas & Ethnic Gowns</h3>
+                        <p>Voluminous can-can flared lehengas, crop-top skirt ensembles, and Indo-Western evening gowns tailored to your style.</p>
+                        <ul class="service-tags">
+                            <li><span>✦ Multi-Can-Can Volume</span></li>
+                            <li><span>✦ Crop Top & Dupatta Styling</span></li>
+                            <li><span>✦ Party & Festive Wear</span></li>
+                        </ul>
+                        <div class="card-footer">
+                            <a href="#contact" class="service-inquire-btn" data-service="Lehengas & Ethnic Gowns">Customize Outfit →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5: Tailoring Classes -->
+                <div class="card service-card">
+                    <div class="card-img-wrapper">
+                        <img src="Learning.png" alt="Learn Professional Tailoring">
+                        <span class="service-badge academy-badge">Certified Courses</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Learn Tailoring & Designing</h3>
+                        <p>Transform your passion into a livelihood. Hands-on masterclasses covering pattern making, machine handling, and bridal embroidery.</p>
+                        <ul class="service-tags">
+                            <li><span>✦ Beginner to Pro Modules</span></li>
+                            <li><span>✦ Pattern Drafting & Cutting</span></li>
+                            <li><span>✦ Individual Attention</span></li>
+                        </ul>
+                        <div class="card-footer">
+                            <a href="#contact" class="service-inquire-btn" data-service="Tailoring Classes">Join Next Batch →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6: Express & Alterations -->
+                <div class="card service-card service-highlight-card">
+                    <div class="card-img-wrapper custom-graphic-wrapper">
+                        <div class="graphic-icon-wrap">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            <span class="graphic-speed-badge">24 - 48h</span>
+                        </div>
+                        <span class="service-badge">Fast Service</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Express Stitching & Alterations</h3>
+                        <p>Urgent family function? We provide 24-48 hour rush stitching and precision alterations to resize and reshape your outfits.</p>
+                        <ul class="service-tags">
+                            <li><span>✦ 24-48 Hour Rush Orders</span></li>
+                            <li><span>✦ Resizing & Reshaping</span></li>
+                            <li><span>✦ Saree Fall, Pico & Tassels</span></li>
+                        </ul>
+                        <div class="card-footer">
+                            <a href="#contact" class="service-inquire-btn" data-service="Express Stitching & Alterations">Request Rush Order →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works / Process Section -->
+    <section id="process" class="process-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Craftsmanship Journey</span>
+                <h2>How It Works</h2>
+                <div class="divider"></div>
+                <p class="section-intro">Experience a seamless, personalized tailoring journey from measurement to the final mirror reveal.</p>
+            </div>
+
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-icon-box">
+                        <span class="step-num">01</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Design Consultation</h3>
+                        <p>Share your ideas, fabric, or Pinterest references. We advise on necklines, sleeve cuts, and embroidery motifs that flatter your style.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-icon-box">
+                        <span class="step-num">02</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Precision Measurement</h3>
+                        <p>We take accurate, multi-point measurements considering your posture, ease preferences, and comfort requirements.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-icon-box">
+                        <span class="step-num">03</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Master Cutting & Stitching</h3>
+                        <p>Our skilled artisans draft patterns, execute intricate Aari embroidery, and stitch with reinforced durable seam lines.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-icon-box">
+                        <span class="step-num">04</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Trial & Perfect Delivery</h3>
+                        <p>Experience a fitting trial. Any micro-adjustments are performed free of charge to guarantee 100% satisfaction before delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fashion Gallery Section -->
+    <section id="gallery" class="gallery reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Portfolio</span>
+                <h2>Fashion Gallery</h2>
+                <div class="divider"></div>
+                <p class="section-intro">Take a glimpse into our recent bridal couture, blouse designs, and handcrafted creations.</p>
+            </div>
+
+            <!-- Gallery Filter Buttons -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Creations</button>
+                <button class="filter-btn" data-filter="bridal">Bridal Blouses</button>
+                <button class="filter-btn" data-filter="suits">Salwar & Suits</button>
+                <button class="filter-btn" data-filter="lehengas">Lehengas & Gowns</button>
+                <button class="filter-btn" data-filter="training">Academy & Studio</button>
+            </div>
+
+            <div class="gallery-container">
+                <div class="gallery-item" data-category="bridal" data-src="Gallery.png" data-caption="Handcrafted Aari Bridal Blouse with Intricate Peacock & Mango Motifs">
+                    <img src="Gallery.png" alt="Bridal Blouse Aari Work">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Bridal Blouse</span>
+                            <h4>Aari Peacock Embroidery</h4>
+                        </div>
+                        <span class="gallery-zoom-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="bridal" data-src="Blouse.png" data-caption="Traditional Kundan & Zardozi Wedding Blouse Stitching">
+                    <img src="Blouse.png" alt="Designer Blouse">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Bridal Blouse</span>
+                            <h4>Kundan & Zardozi Detailing</h4>
+                        </div>
+                        <span class="gallery-zoom-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="bridal" data-src="Bridal Collection.png" data-caption="Signature Bridal Muhurtham Collection with Heavy Hand Embroidery">
+                    <img src="Bridal Collection.png" alt="Bridal Collection">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Bridal Collection</span>
+                            <h4>Royal Muhurtham Trousseau</h4>
+                        </div>
+                        <span class="gallery-zoom-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="suits" data-src="Salwar Suits.png" data-caption="Custom Designer Salwar Suit with Rich Gold Zari Accents">
+                    <img src="Salwar Suits.png" alt="Salwar Suit">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Salwar Suits</span>
+                            <h4>Festive Anarkali Suit</h4>
+                        </div>
+                        <span class="gallery-zoom-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="lehengas" data-src="Layes.png" data-caption="Contemporary Festive Lehenga & Crop Top with Flared Silhouette">
+                    <img src="Layes.png" alt="Festive Lehenga">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Lehengas</span>
+                            <h4>Custom Can-Can Lehenga</h4>
+                        </div>
+                        <span class="gallery-zoom-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="training" data-src="Learning.png" data-caption="Hands-on Professional Tailoring & Pattern Cutting Masterclass">
+                    <img src="Learning.png" alt="Tailoring Classes">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Tailoring Academy</span>
+                            <h4>Pattern Drafting Workshop</h4>
+                        </div>
+                        <span class="gallery-zoom-icon">+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews / Testimonials Section -->
+    <section id="reviews" class="reviews reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag light-tag">Client Love</span>
+                <h2>What Our Customers Say</h2>
+                <div class="divider"></div>
+                <p class="section-intro light-intro">Discover why over 5,000+ happy women in and around Dindigul trust Lakshmi's Tailoring.</p>
+            </div>
+
+            <div class="reviews-container">
+                <div class="review-box">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">PM</div>
+                        <div class="reviewer-meta">
+                            <h4>Priya Manoharan</h4>
+                            <span class="reviewer-badge">Bridal Customer • Dindigul</span>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="review-quote">"Lakshmi's Tailoring made my wedding blouse look like royalty! The Aari work with peacock motifs was breathtaking, and the fitting was 100% spot-on during the very first trial. All my wedding guests praised it!"</p>
+                    <span class="service-reviewed">Service: Bridal Aari Blouse</span>
+                </div>
+
+                <div class="review-box">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">KS</div>
+                        <div class="reviewer-meta">
+                            <h4>Kavitha Sundaram</h4>
+                            <span class="reviewer-badge">Regular Client • Madurai</span>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="review-quote">"I have been stitching my festive salwar suits and Anarkalis here for over 3 years. The neckline finishing, shoulder fit, and stitching durability are simply unmatched. Punctual delivery every single time."</p>
+                    <span class="service-reviewed">Service: Anarkali & Salwar Suits</span>
+                </div>
+
+                <div class="review-box">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">DJ</div>
+                        <div class="reviewer-meta">
+                            <h4>Deepa Jayakumar</h4>
+                            <span class="reviewer-badge">Academy Student • Dindigul</span>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="review-quote">"Enrolled in their 3-month tailoring course. Lakshmi mam teaches from the fundamentals of measurement taking to advanced bridal blouse cutting with extreme patience. I am now confidently stitching for my own clients!"</p>
+                    <span class="service-reviewed">Service: Professional Tailoring Course</span>
+                </div>
+
+                <div class="review-box">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">AR</div>
+                        <div class="reviewer-meta">
+                            <h4>Ananya Radhakrishnan</h4>
+                            <span class="reviewer-badge">Express Fitting • Chennai</span>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="review-quote">"Needed an urgent blouse stitching within 24 hours for my cousin's wedding in Dindigul. They delivered on time with impeccable finishing and luxury piping. Truly a lifesaver with five-star service!"</p>
+                    <span class="service-reviewed">Service: 24h Express Blouse Stitching</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Got Questions?</span>
+                <h2>Frequently Asked Questions</h2>
+                <div class="divider"></div>
+                <p class="section-intro">Here are answers to the most common questions regarding our stitching, delivery timelines, and classes.</p>
+            </div>
+
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How many days do you take for regular and bridal blouse stitching?</span>
+                        <span class="faq-toggle-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Standard blouse and salwar stitching usually takes <strong>3 to 5 business days</strong>. For heavy bridal Aari embroidery and wedding lehengas, we recommend booking <strong>10 to 15 days in advance</strong>. If you have an urgent event, our <strong>24 to 48-hour Express Service</strong> is also available!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can I bring my own fabric and design photos from Pinterest or Instagram?</span>
+                        <span class="faq-toggle-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, absolutely! Most of our clients bring screenshot references from Instagram or Pinterest. Our master tailors will review the design with you and adapt it precisely to suit your fabric texture and body shape.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you provide Aari embroidery and hand maggam work customization?</span>
+                        <span class="faq-toggle-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We have in-house master Aari artisans specializing in zardozi, kundan stones, beadwork, pearl accents, thread shading, cutwork, and custom bridal themes such as bride-groom motifs and temple architecture.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What if the stitched outfit needs a minor alteration?</span>
+                        <span class="faq-toggle-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We provide a <strong>100% Fit Guarantee</strong>. When you come for your fitting trial, any adjustments (tightening, loosening, sleeve adjustments) are performed promptly and completely <strong>free of charge</strong> until you are thrilled with the fit.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How do I enroll in your tailoring and fashion designing classes?</span>
+                        <span class="faq-toggle-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our tailoring courses run in flexible morning and afternoon batches for homemakers, students, and aspiring entrepreneurs. You can call or WhatsApp us at <strong>+91 8667441462</strong> or submit the contact form to reserve your seat in the upcoming batch.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Appointment Section -->
+    <section id="contact" class="contact reveal">
+        <div class="container">
+            <div class="contact-wrapper">
+                
+                <!-- Left Side: Contact Information -->
+                <div class="contact-info reveal-left">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2>Let's Create Something Truly Beautiful.</h2>
+                    <p class="contact-desc">Reach out to us to schedule a fitting consultation, request bridal embroidery catalogs, or inquire about tailoring academy batches.</p>
+                    
+                    <div class="contact-details">
+                        <a href="tel:+918667441462" class="contact-item">
+                            <div class="icon-box">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            </div>
+                            <div class="item-text">
+                                <h4>Call Directly</h4>
+                                <p>+91 8667441462</p>
+                                <span class="contact-hint">Quick response via call</span>
+                            </div>
+                        </a>
+
+                        <a href="https://wa.me/918667441462?text=Hello%20Lakshmi's%20Tailoring,%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" class="contact-item whatsapp-contact-item">
+                            <div class="icon-box whatsapp-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                            </div>
+                            <div class="item-text">
+                                <h4>Chat on WhatsApp</h4>
+                                <p>+91 8667441462</p>
+                                <span class="contact-hint">Send photos & references instantly</span>
+                            </div>
+                        </a>
+
+                        <a href="mailto:dgltailoring@gmail.com" class="contact-item">
+                            <div class="icon-box">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div class="item-text">
+                                <h4>Email Us</h4>
+                                <p>dgltailoring@gmail.com</p>
+                                <span class="contact-hint">For inquiries & course brochures</span>
+                            </div>
+                        </a>
+
+                        <div class="contact-item">
+                            <div class="icon-box">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div class="item-text">
+                                <h4>Visit Our Studio</h4>
+                                <p>Dindigul, Tamil Nadu</p>
+                                <span class="contact-hint">Mon - Sat: 9:30 AM - 8:30 PM | Sun: 10 AM - 2 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Side: Glowing Appointment Form -->
+                <div class="form-container reveal-right">
+                    <form id="contactForm" class="glass-form">
+                        <div class="form-header">
+                            <h3>Book Your Appointment</h3>
+                            <p>Fill out the details below and we will contact you promptly.</p>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required autocomplete="name">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="mobile">Mobile Number (Call / WhatsApp) *</label>
+                            <div class="phone-input-wrapper">
+                                <span class="country-code-badge">🇮🇳 +91</span>
+                                <input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile number" required autocomplete="tel" inputmode="numeric" maxlength="14">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="serviceSelect">Service Interested In</label>
+                            <select id="serviceSelect" name="service" class="form-select">
+                                <option value="Designer Blouse Stitching">Designer Blouse Stitching</option>
+                                <option value="Bridal Collection & Aari Work">Bridal Collection & Aari Work</option>
+                                <option value="Salwar Suits & Chudidhars">Salwar Suits & Chudidhars</option>
+                                <option value="Lehengas & Ethnic Gowns">Lehengas & Ethnic Gowns</option>
+                                <option value="Tailoring Classes & Academy">Tailoring Classes & Academy</option>
+                                <option value="Express Stitching / Alterations">Express Stitching / Alterations</option>
+                                <option value="Other Inquiries">Other Inquiries</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="message">Your Requirements / Event Date *</label>
+                            <textarea id="message" name="message" placeholder="Describe your design requirement, preferred date, or questions..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="primary-btn submit-btn gradient-btn" id="submitBtn">
+                            <span class="btn-text">Send Message ✨</span>
+                            <span class="btn-loader" style="display:none;"></span>
+                        </button>
+
+                        <p class="form-privacy-note">🔒 We respect your privacy. Your details will only be used to contact you regarding your stitching inquiry.</p>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Action Button -->
+    <a href="https://wa.me/918667441462?text=Hello%20Lakshmi's%20Tailoring,%20I%20would%20like%20to%20inquire%20about%20stitching%20services." target="_blank" class="floating-whatsapp-btn" aria-label="Chat on WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="#ffffff"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        <span class="whatsapp-tooltip">Chat with us</span>
+        <span class="ping-circle"></span>
+    </a>
+
+    <!-- Floating Back-to-Top Button -->
+    <button id="backToTopBtn" class="back-to-top-btn" aria-label="Back to Top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <!-- Gallery Lightbox Modal -->
+    <div id="galleryModal" class="gallery-modal" aria-hidden="true">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <div class="modal-content-wrap">
+            <img class="modal-image" id="modalImg" alt="Enlarged gallery view">
+            <div class="modal-caption" id="modalCaption"></div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification Container -->
+    <div id="toastNotification" class="toast-notification"></div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-col brand-col">
+                <div class="logo-text">
+                    <span class="brand-title">LAKSHMI'S</span>
+                    <span class="brand-subtitle">TAILORING & BOUTIQUE</span>
+                </div>
+                <p class="footer-desc">Dindigul's premier ladies tailoring studio. Dedicated to master craftsmanship, perfect fitting, and timeless bridal couture since 2012.</p>
+                <div class="footer-social-links">
+                    <a href="https://wa.me/918667441462" target="_blank" aria-label="WhatsApp" class="social-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    </a>
+                    <a href="tel:+918667441462" aria-label="Phone" class="social-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    </a>
+                    <a href="mailto:dgltailoring@gmail.com" aria-label="Email" class="social-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Tailoring Services</a></li>
+                    <li><a href="#process">Our Process</a></li>
+                    <li><a href="#gallery">Fashion Gallery</a></li>
+                    <li><a href="#reviews">Client Testimonials</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Our Specialities</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Bridal Aari Blouse Stitching</a></li>
+                    <li><a href="#services">Custom Salwar Suits & Anarkalis</a></li>
+                    <li><a href="#services">Designer Lehengas & Gowns</a></li>
+                    <li><a href="#services">Professional Tailoring Classes</a></li>
+                    <li><a href="#services">24-48h Express Stitching</a></li>
+                    <li><a href="#services">Precision Fit Alterations</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Studio Location</h4>
+                <p class="footer-contact-item">📍 Dindigul, Tamil Nadu - India</p>
+                <p class="footer-contact-item">📞 +91 8667441462</p>
+                <p class="footer-contact-item">✉️ dgltailoring@gmail.com</p>
+                <p class="footer-hours">🕒 Mon - Sat: 9:30 AM – 8:30 PM<br>Sunday: 10:00 AM – 2:00 PM</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>© 2026 LAKSHMI'S TAILORING & BOUTIQUE | All Rights Reserved.</p>
+                <p class="crafted-text">Crafted with passion for authentic ladies couture ✨</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- EmailJS Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+
+</body>
+</html>
